@@ -1,0 +1,110 @@
+{
+  "entities": {
+    "race": {
+      "title": "Race",
+      "description": "Estado y configuración completa de un evento de triatlón y ciclismo",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador único de la carrera"
+        },
+        "raceName": {
+          "type": "string",
+          "description": "Nombre oficial de la carrera"
+        },
+        "raceDate": {
+          "type": "string",
+          "description": "Fecha del evento en formato AAAA-MM-DD"
+        },
+        "raceLocation": {
+          "type": "string",
+          "description": "Sede o circuito de la carrera"
+        },
+        "description": {
+          "type": "string",
+          "description": "Descripción general y notas técnicas del circuito"
+        },
+        "weather": {
+          "type": "string",
+          "description": "Condición climática y temperatura"
+        },
+        "organizer": {
+          "type": "string",
+          "description": "Entidad o comité organizador oficial"
+        },
+        "cardThemeColor": {
+          "type": "string",
+          "description": "Color temático hexadecimal de la tarjeta"
+        },
+        "startTime": {
+          "type": "number",
+          "description": "Timestamp del disparo oficial de inicio en milisegundos"
+        },
+        "isLive": {
+          "type": "boolean",
+          "description": "Indica si la carrera se encuentra en curso"
+        },
+        "lastUpdated": {
+          "type": "number",
+          "description": "Timestamp de la última sincronización en la nube"
+        }
+      },
+      "required": ["id", "raceName", "raceDate", "raceLocation"]
+    },
+    "passRecord": {
+      "title": "PassRecord",
+      "description": "Registro de paso de dorsal en un puesto de control",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identificador del registro de paso"
+        },
+        "raceId": {
+          "type": "string",
+          "description": "Identificador de la carrera a la que pertenece"
+        },
+        "bib": {
+          "type": "number",
+          "description": "Número de dorsal del atleta"
+        },
+        "checkpointId": {
+          "type": "string",
+          "description": "Identificador del puesto de control donde se registró el paso"
+        },
+        "timestamp": {
+          "type": "number",
+          "description": "Timestamp del paso en milisegundos"
+        },
+        "timeFormatted": {
+          "type": "string",
+          "description": "Tiempo formateado en HH:MM:SS.mmm"
+        },
+        "lapNumber": {
+          "type": "number",
+          "description": "Número de vuelta calculada"
+        },
+        "judgeName": {
+          "type": "string",
+          "description": "Nombre o distintivo del juez en puesto"
+        }
+      },
+      "required": ["id", "raceId", "bib", "checkpointId", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/races/{raceId}": {
+      "schema": {
+        "$ref": "race"
+      },
+      "description": "Documentos de carreras con su configuración oficial, categorías y atletas"
+    },
+    "/races/{raceId}/passes/{passId}": {
+      "schema": {
+        "$ref": "passRecord"
+      },
+      "description": "Capturas de dorsales y marcas de tiempo en puestos de control para la carrera"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TriJuez Ciclismo",
+  "description": "Sistema en tiempo real para jueces de triatlón: captura numérica ultra-rápida en ruta, corroboración de checkpoints y control estricto de vueltas por categoría.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

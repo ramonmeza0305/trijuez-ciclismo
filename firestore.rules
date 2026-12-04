@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Races collection
+    match /races/{raceId} {
+      // Single race document fetch
+      allow get: if isValidId(raceId);
+      // List races in lobby / selector
+      allow list: if true;
+
+      allow create, update: if isValidId(raceId);
+      allow delete: if isValidId(raceId);
+
+      // Checkpoint passes subcollection
+      match /passes/{passId} {
+        // Single pass record fetch
+        allow get: if isValidId(raceId) && isValidId(passId);
+        // List passes query for this race
+        allow list: if isValidId(raceId);
+
+        allow create, update: if isValidId(raceId) && isValidId(passId);
+        allow delete: if isValidId(raceId) && isValidId(passId);
+      }
+    }
+  }
+}

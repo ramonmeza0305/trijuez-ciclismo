@@ -1,0 +1,510 @@
+{
+  "activeRaceId": "race-default",
+  "races": {
+    "race-default": {
+      "id": "race-default",
+      "raceName": "Campeonato Nacional de Triatlón — Prueba de Ciclismo",
+      "raceDate": "2026-11-05",
+      "raceLocation": "Circuito Costero de la Marina",
+      "description": "Circuito cerrado de ciclismo sobre asfalto. Zona de transición Box T1 activa.",
+      "weather": "23°C · Despejado y brisa suave",
+      "organizer": "Comité Organizador de Triatlón",
+      "cardThemeColor": "#6366f1",
+      "startTime": 1793852820000,
+      "isLive": true,
+      "categories": [
+        {
+          "id": "olimpico",
+          "name": "Olímpico Estándar",
+          "distanceKm": 40,
+          "totalLaps": 4,
+          "color": "#3b82f6",
+          "description": "40 km totales divididos en 4 vueltas de 10 km"
+        },
+        {
+          "id": "sprint",
+          "name": "Sprint Individual",
+          "distanceKm": 20,
+          "totalLaps": 2,
+          "color": "#10b981",
+          "description": "20 km totales divididos en 2 vueltas de 10 km"
+        },
+        {
+          "id": "media_distancia",
+          "name": "Media Distancia (70.3)",
+          "distanceKm": 90,
+          "totalLaps": 6,
+          "color": "#f59e0b",
+          "description": "90 km totales divididos en 6 vueltas de 15 km"
+        },
+        {
+          "id": "promocional",
+          "name": "Promocional / Relevos",
+          "distanceKm": 10,
+          "totalLaps": 1,
+          "color": "#8b5cf6",
+          "description": "10 km vuelta única de iniciación"
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "cp-1",
+          "code": "A",
+          "name": "Salida Transición Box (T1)",
+          "km": 0,
+          "description": "Montaje de bicicleta e inicio de vuelta",
+          "order": 1,
+          "color": "#10b981"
+        },
+        {
+          "id": "cp-2",
+          "code": "B",
+          "name": "Retorno Norte / Pinar",
+          "km": 4.8,
+          "description": "Giro de 180° extremo norte del circuito",
+          "order": 2,
+          "color": "#3b82f6"
+        },
+        {
+          "id": "cp-3",
+          "code": "C",
+          "name": "Puente Costero / Mirador",
+          "km": 7.6,
+          "description": "Tramo de repecho y paso por av. del Mar",
+          "order": 3,
+          "color": "#f59e0b"
+        },
+        {
+          "id": "cp-4",
+          "code": "D",
+          "name": "Cierre de Vuelta / Entrada T2",
+          "km": 10,
+          "description": "Paso por meta intermedia o desvío a boxes",
+          "order": 4,
+          "color": "#8b5cf6"
+        }
+      ],
+      "competitors": [
+        {
+          "id": "c-101",
+          "bib": 101,
+          "name": "Carlos Mendoza Ríos",
+          "category": "Olímpico Estándar",
+          "gender": "M",
+          "club": "Triatlón Pacífico",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-102",
+          "bib": 102,
+          "name": "Valeria Sotomayor",
+          "category": "Olímpico Estándar",
+          "gender": "F",
+          "club": "Club Náutico",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-103",
+          "bib": 103,
+          "name": "Esteban Morales",
+          "category": "Olímpico Estándar",
+          "gender": "M",
+          "club": "Titanium Tri",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-104",
+          "bib": 104,
+          "name": "Sofía Larrea Gómez",
+          "category": "Olímpico Estándar",
+          "gender": "F",
+          "club": "Águilas Velo",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-105",
+          "bib": 105,
+          "name": "Martín Barahona",
+          "category": "Olímpico Estándar",
+          "gender": "M",
+          "club": "Independiente",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-106",
+          "bib": 106,
+          "name": "Diego Ferrando",
+          "category": "Olímpico Estándar",
+          "gender": "M",
+          "club": "Metropolitan Tri",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-107",
+          "bib": 107,
+          "name": "Lucía Benavides",
+          "category": "Olímpico Estándar",
+          "gender": "F",
+          "club": "Triatlón Pacífico",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-108",
+          "bib": 108,
+          "name": "Alejandro Ocampo",
+          "category": "Olímpico Estándar",
+          "gender": "M",
+          "club": "Titanium Tri",
+          "targetLaps": 4,
+          "status": "active"
+        },
+        {
+          "id": "c-201",
+          "bib": 201,
+          "name": "Bruno Valenzuela",
+          "category": "Sprint Individual",
+          "gender": "M",
+          "club": "Veloz Endurance",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-202",
+          "bib": 202,
+          "name": "Camila Villalobos",
+          "category": "Sprint Individual",
+          "gender": "F",
+          "club": "Águilas Velo",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-203",
+          "bib": 203,
+          "name": "Sebastián Pardo",
+          "category": "Sprint Individual",
+          "gender": "M",
+          "club": "Costa Brava Tri",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-204",
+          "bib": 204,
+          "name": "Renata Cisneros",
+          "category": "Sprint Individual",
+          "gender": "F",
+          "club": "Metropolitan Tri",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-205",
+          "bib": 205,
+          "name": "Joaquín Salcedo",
+          "category": "Sprint Individual",
+          "gender": "M",
+          "club": "Club Náutico",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-206",
+          "bib": 206,
+          "name": "Daniela Cáceres",
+          "category": "Sprint Individual",
+          "gender": "F",
+          "club": "Titanium Tri",
+          "targetLaps": 2,
+          "status": "active"
+        },
+        {
+          "id": "c-301",
+          "bib": 301,
+          "name": "Rodrigo Zúñiga",
+          "category": "Media Distancia (70.3)",
+          "gender": "M",
+          "club": "Iron Team 70.3",
+          "targetLaps": 6,
+          "status": "active"
+        },
+        {
+          "id": "c-302",
+          "bib": 302,
+          "name": "Mariana Duarte",
+          "category": "Media Distancia (70.3)",
+          "gender": "F",
+          "club": "Ultra Endurance",
+          "targetLaps": 6,
+          "status": "active"
+        },
+        {
+          "id": "c-303",
+          "bib": 303,
+          "name": "Fernando Quintero",
+          "category": "Media Distancia (70.3)",
+          "gender": "M",
+          "club": "Iron Team 70.3",
+          "targetLaps": 6,
+          "status": "active"
+        },
+        {
+          "id": "c-304",
+          "bib": 304,
+          "name": "Gabriela Monroy",
+          "category": "Media Distancia (70.3)",
+          "gender": "F",
+          "club": "Titanium Tri",
+          "targetLaps": 6,
+          "status": "active"
+        },
+        {
+          "id": "c-401",
+          "bib": 401,
+          "name": "Mateo Riquelme",
+          "category": "Promocional / Relevos",
+          "gender": "M",
+          "club": "Escuela Triatlón",
+          "targetLaps": 1,
+          "status": "active"
+        },
+        {
+          "id": "c-402",
+          "bib": 402,
+          "name": "Elena Santoro",
+          "category": "Promocional / Relevos",
+          "gender": "F",
+          "club": "Escuela Triatlón",
+          "targetLaps": 1,
+          "status": "active"
+        }
+      ],
+      "records": [
+        {
+          "id": "rec-1",
+          "bib": 201,
+          "checkpointId": "cp-1",
+          "timestamp": 1793852885663,
+          "timeFormatted": "04:28:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-2",
+          "bib": 201,
+          "checkpointId": "cp-2",
+          "timestamp": 1793853245663,
+          "timeFormatted": "04:34:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Retorno Norte"
+        },
+        {
+          "id": "rec-3",
+          "bib": 201,
+          "checkpointId": "cp-3",
+          "timestamp": 1793853545663,
+          "timeFormatted": "04:39:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Puente Mirador"
+        },
+        {
+          "id": "rec-4",
+          "bib": 201,
+          "checkpointId": "cp-4",
+          "timestamp": 1793853785663,
+          "timeFormatted": "04:43:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Meta Intermedia"
+        },
+        {
+          "id": "rec-5",
+          "bib": 201,
+          "checkpointId": "cp-1",
+          "timestamp": 1793853845663,
+          "timeFormatted": "04:44:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-6",
+          "bib": 201,
+          "checkpointId": "cp-2",
+          "timestamp": 1793854205663,
+          "timeFormatted": "04:50:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Retorno Norte"
+        },
+        {
+          "id": "rec-7",
+          "bib": 201,
+          "checkpointId": "cp-3",
+          "timestamp": 1793854505663,
+          "timeFormatted": "04:55:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Puente Mirador"
+        },
+        {
+          "id": "rec-8",
+          "bib": 201,
+          "checkpointId": "cp-4",
+          "timestamp": 1793854745663,
+          "timeFormatted": "04:59:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Meta Intermedia"
+        },
+        {
+          "id": "rec-9",
+          "bib": 101,
+          "checkpointId": "cp-1",
+          "timestamp": 1793852945663,
+          "timeFormatted": "04:29:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-10",
+          "bib": 101,
+          "checkpointId": "cp-2",
+          "timestamp": 1793853305663,
+          "timeFormatted": "04:35:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Retorno Norte"
+        },
+        {
+          "id": "rec-11",
+          "bib": 101,
+          "checkpointId": "cp-3",
+          "timestamp": 1793853605663,
+          "timeFormatted": "04:40:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Puente Mirador"
+        },
+        {
+          "id": "rec-12",
+          "bib": 101,
+          "checkpointId": "cp-4",
+          "timestamp": 1793853905663,
+          "timeFormatted": "04:45:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Meta Intermedia"
+        },
+        {
+          "id": "rec-13",
+          "bib": 101,
+          "checkpointId": "cp-1",
+          "timestamp": 1793853965663,
+          "timeFormatted": "04:46:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-14",
+          "bib": 101,
+          "checkpointId": "cp-2",
+          "timestamp": 1793854385663,
+          "timeFormatted": "04:53:05.6",
+          "lapNumber": 2,
+          "judgeName": "Juez Retorno Norte"
+        },
+        {
+          "id": "rec-15",
+          "bib": 102,
+          "checkpointId": "cp-1",
+          "timestamp": 1793853005663,
+          "timeFormatted": "04:30:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-16",
+          "bib": 102,
+          "checkpointId": "cp-2",
+          "timestamp": 1793853365663,
+          "timeFormatted": "04:36:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Retorno Norte"
+        },
+        {
+          "id": "rec-17",
+          "bib": 102,
+          "checkpointId": "cp-3",
+          "timestamp": 1793853665663,
+          "timeFormatted": "04:41:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Puente Mirador"
+        },
+        {
+          "id": "rec-18",
+          "bib": 102,
+          "checkpointId": "cp-4",
+          "timestamp": 1793854025663,
+          "timeFormatted": "04:47:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Meta Intermedia"
+        },
+        {
+          "id": "rec-19",
+          "bib": 202,
+          "checkpointId": "cp-1",
+          "timestamp": 1793853065663,
+          "timeFormatted": "04:31:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Salida T1"
+        },
+        {
+          "id": "rec-20",
+          "bib": 202,
+          "checkpointId": "cp-3",
+          "timestamp": 1793853485663,
+          "timeFormatted": "04:38:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Puente Mirador",
+          "flagged": true,
+          "flagReason": "Saltó CP2"
+        },
+        {
+          "id": "rec-21",
+          "bib": 202,
+          "checkpointId": "cp-4",
+          "timestamp": 1793853845663,
+          "timeFormatted": "04:44:05.6",
+          "lapNumber": 1,
+          "judgeName": "Juez Meta Intermedia"
+        }
+      ],
+      "connectedJudges": 1,
+      "routeMap": {
+        "defaultBg": "schematic",
+        "pins": {
+          "cp-1": {
+            "x": 18,
+            "y": 55
+          },
+          "cp-2": {
+            "x": 48,
+            "y": 20
+          },
+          "cp-3": {
+            "x": 82,
+            "y": 50
+          },
+          "cp-4": {
+            "x": 50,
+            "y": 80
+          }
+        }
+      },
+      "organizer": "Comité Organizador de Triatlón",
+      "weather": "23°C · Despejado y brisa suave",
+      "description": "Circuito cerrado de ciclismo sobre asfalto. Zona de transición Box T1 activa.",
+      "cardThemeColor": "#10b981"
+    }
+  }
+}
